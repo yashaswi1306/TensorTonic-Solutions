@@ -13,7 +13,7 @@ def covariance_matrix(X: list) -> np.ndarray:
         total=0.0
         for j in range(m):
             total+=X[j][i]
-            mean=total/(m)
+        mean=total/(m)
         for j in range(m):
                 # total+=X[j][i]
             # mean=total/(m)
