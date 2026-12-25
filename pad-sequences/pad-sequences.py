@@ -23,6 +23,5 @@ def pad_sequences(seqs: list, pad_value: int = 0, max_len: int | None = None) ->
             ans.append(seqs[i][0:max_len])
         else:
             ans.append(seqs[i]+[pad_value]*diff)
-            # ans=
 
     return np.array(ans, dtype=int)
